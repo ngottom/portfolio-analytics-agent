@@ -1,0 +1,16 @@
+# Core
+google-genai>=0.10.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+
+# REST API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Web UI
+streamlit>=1.28.0
+
+# Tests
+pytest>=7.4.0
+httpx>=0.25.0
